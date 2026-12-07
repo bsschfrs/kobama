@@ -192,6 +192,18 @@ const VISUALS = {
     [2.2, 0, 0, 0.9, 1.8, 0.25, "charcoal"],
     [2.4, 0.6, 0.25, 0.4, 0.4, 0.3, "orange"],
   ],
+  // Drie manieren van bouwen, van linksvoor naar rechtsachter. WordPress: een antraciet basis
+  // met losse oranje blokjes erop (plug-ins). Sjabloon: een antraciet blok dat zijn vaste mal
+  // (gestippeld) niet vult. Maatwerk: één blauw blok dat precies past.
+  "maatwerk-website": [
+    [0, 4.0, 0, 1.4, 1.4, 0.7, "charcoal"],
+    [0.1, 4.1, 0.7, 0.5, 0.5, 0.4, "orange"],
+    [0.8, 4.1, 0.7, 0.5, 0.5, 0.6, "orange"],
+    [0.1, 4.8, 0.7, 0.5, 0.5, 0.3, "orange"],
+    [0, 1.6, 0, 1.4, 1.4, 1.4, "ghost"],
+    [0.25, 1.85, 0, 0.9, 0.9, 0.9, "charcoal"],
+    [0, -0.8, 0, 1.4, 1.4, 1.4, "blue"],
+  ],
 };
 
 const C30 = Math.cos(Math.PI / 6), S30 = 0.5;

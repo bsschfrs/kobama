@@ -20,6 +20,8 @@ De prijs van een website hangt vooral af van het type site en van hoeveel werk j
 - **Wat je nog meer wilt laten doen.** Je kunt alleen de website laten bouwen. Je kunt ook hulp vragen bij bijvoorbeeld vindbaarheid in Google (SEO). Dat soort werk loopt door na de oplevering, dus daar hoort geen eenmalige prijs bij.
 - **Teksten en beeld.** Bij KOBAMA schrijven wij de teksten voor je website. Je logo lever je zelf aan. Wat goede teksten opleveren, lees je in [websiteteksten laten schrijven](/blog/website-teksten-laten-schrijven/).
 
+Ook de manier van bouwen telt mee in de prijs. Het verschil tussen een website op maat, WordPress en een sjabloon lees je in [maatwerk, WordPress of sjabloon](/blog/maatwerk-website/).
+
 ## Welke kosten van een website zijn eenmalig en welke komen terug?
 
 De bouw van een website betaal je één keer. Hosting, je domeinnaam en onderhoud zijn kosten die terugkomen, per maand of per jaar.

@@ -27,6 +27,8 @@ Het type website bepaalt het meeste van de prijs en de bouwtijd. De keuze is voo
 
 Een eenvoudige site is vaak genoeg. Wanneer één pagina volstaat, lees je op de pagina [one-page website laten maken](/one-page-website-laten-maken/). Heb je al een site die niet meer past, dan staat op [website vernieuwen](/website-vernieuwen/) hoe je dat aanpakt.
 
+Of je site op maat, met WordPress of met een sjabloon gebouwd wordt, lees je in [maatwerk, WordPress of sjabloon](/blog/maatwerk-website/).
+
 ## Wat kost een website laten maken?
 
 De bouw van een website betaal je één keer, hosting, een domeinnaam en onderhoud komen daar jaarlijks of maandelijks bij. Bij KOBAMA kan een website vanaf €800 excl. btw. Wat jouw site precies kost, hangt af van het type site en van wat je ons nog meer wilt laten doen, zoals SEO.

@@ -134,3 +134,11 @@ beide veel klanten via ChatGPT of Claude. Dat konden we niet zelf controleren. W
 - Weinig pagina's is genoeg: dealerpilot heeft er tien, zonder blog. Esdoorn heeft wel llms.txt, dealerpilot niet.
 
 Voor KOBAMA blokkeert vooral het ontbreken van bevestigde feiten (btw, adres, KvK, telefoon, doorlooptijd, reviews).
+
+## 7 december 2026: de artikelwachtrij liep leeg
+
+Na 2 december verscheen er geen nieuw artikel. De techniek werkte; er stond gewoon niets meer
+ingepland, en niemand kreeg daar een seintje van. Les: plan altijd een nieuwe reeks voordat de
+vorige op is, en laat Claude bij elke inplanbeurt melden tot welke datum de wachtrij loopt.
+Artikel 2 (maatwerk, WordPress of sjabloon) bleef liggen omdat de bouwwijze niet bevestigd was.
+Met vier meerkeuzevragen via de vragenkaart was het interview in een paar minuten rond.

@@ -48,6 +48,17 @@ Werk dit bestand bij zodra een founder iets bevestigt of corrigeert. Noteer wie 
 - KOBAMA staat open voor maatwerk, met de meeste ervaring in **eenvoudige, betaalbare sites**
   voor kleine en middelgrote bedrijven. (Bas, 10-11-2026)
 
+## Werkwijze bij het bouwen
+
+- KOBAMA bouwt websites **op maat in code** (geen WordPress of sjabloon). (Bas, 07-12-2026)
+  Waarom precies is nog niet bevestigd: schrijf geen motief op naam van KOBAMA.
+- De klant kan **op verzoek** zelf teksten en foto's aanpassen: standaard lopen aanpassingen via KOBAMA,
+  maar als de klant het wil, regelt KOBAMA een cms. (Bas, 07-12-2026)
+- Na oplevering is **de klant eigenaar** van de website en de code. (Bas, 07-12-2026)
+- Wil een klant veel zelf publiceren (bijvoorbeeld elke week blogs of nieuws), dan raadt KOBAMA WordPress aan,
+  ook als de klant dan niet bij KOBAMA uitkomt. (Bas, 07-12-2026)
+- KOBAMA kan ook **webshops** bouwen. Dat zijn complexere websites en die kosten meer. (Bas, 07-12-2026)
+
 ## Voorbeelden die we mogen noemen
 
 - **De ondernemer met €2.400 per jaar.** Een ondernemer betaalde elk jaar meer dan €2.400
@@ -59,7 +70,5 @@ Werk dit bestand bij zodra een founder iets bevestigt of corrigeert. Noteer wie 
 
 ## Nog niet bevestigd (niet gebruiken tot een founder het zegt)
 
-- Wie eigenaar is van de website en de code na oplevering.
 - Een citaat met naam.
-- Hoe KOBAMA bouwt (maatwerk, WordPress of iets anders) en waarom: nodig voor roadmap-artikel 2.
-- Of KOBAMA webshops bouwt: nodig voor roadmap-artikel 5.
+- Waarom KOBAMA op maat in code bouwt (het motief, in eigen woorden).

@@ -34,6 +34,8 @@ Je hebt een cms nodig als je vaak zelf teksten, foto's of berichten op je site w
 
 Verandert je site maar een paar keer per jaar, dan kan het ook zonder. Je laat de aanpassingen dan doen door je webbouwer. Een site zonder cms heeft minder software die updates nodig heeft.
 
+Hoe een website op maat zich verhoudt tot WordPress en een sjabloon, lees je in [maatwerk, WordPress of sjabloon](/blog/maatwerk-website/).
+
 ## Wat kost een cms aan onderhoud?
 
 Een cms kost onderhoud, omdat de software regelmatig updates krijgt. Bij WordPress gaat het om WordPress zelf, het thema en de plug-ins (uitbreidingen). Na een update controleer je of je site nog goed werkt.
