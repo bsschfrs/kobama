@@ -1,7 +1,7 @@
 ---
 title: "Maatwerk, WordPress of sjabloon: welke website past bij jou?"
 description: "Het verschil tussen een website op maat, een WordPress-site en een sjabloon, wat elk kost aan onderhoud en hoe je kiest wat bij jouw bedrijf past."
-date: 2026-12-08T09:00:00+01:00
+date: 2026-12-07T12:07:00+01:00
 image: "/images/blog/maatwerk-website.svg"
 imageAlt: "Illustratie met drie bouwblokken van links naar rechts: een grijs blok met losse oranje blokjes erop als WordPress met plug-ins, een grijs blok in een te grote gestippelde mal als sjabloon, en één blauw blok als website op maat."
 ---
