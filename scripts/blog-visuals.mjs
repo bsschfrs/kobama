@@ -204,6 +204,47 @@ const VISUALS = {
     [0.25, 1.85, 0, 0.9, 0.9, 0.9, "charcoal"],
     [0, -0.8, 0, 1.4, 1.4, 1.4, "blue"],
   ],
+  // Sitemap: een plat antraciet blok als lijst, met een rij blauwe pagina's en vooraan oranje.
+  "wat-is-een-sitemap": [
+    [0, 0, 0, 1.2, 4.2, 0.3, "charcoal"],
+    [0.25, 0.2, 0.3, 0.7, 0.7, 0.5, "orange"],
+    [0.25, 1.2, 0.3, 0.7, 0.7, 0.5, "blue"],
+    [0.25, 2.2, 0.3, 0.7, 0.7, 0.5, "blue"],
+    [0.25, 3.2, 0.3, 0.7, 0.7, 0.5, "blue"],
+  ],
+  // Favicon: een groot plat venster met linksboven een klein oranje pictogram.
+  "wat-is-een-favicon": [
+    [0, 0, 0, 3.2, 2.4, 0.3, "charcoal"],
+    [0.2, 1.7, 0.3, 0.5, 0.5, 0.35, "orange"],
+  ],
+  // Alt-tekst: een blauw blok als afbeelding met ervoor een smal plat oranje blok als tekst.
+  "alt-tekst": [
+    [0, 0, 0, 1.8, 1.8, 1.8, "blue"],
+    [2.1, 0, 0, 0.5, 1.8, 0.25, "orange"],
+  ],
+  // Interne links: een groot blauw blok in het midden, drie kleinere blokken eromheen.
+  "interne-links": [
+    [1.2, 1.2, 0, 1.4, 1.4, 1.4, "blue"],
+    [-0.6, 1.6, 0, 0.7, 0.7, 0.7, "charcoal"],
+    [1.6, -0.6, 0, 0.7, 0.7, 0.7, "charcoal"],
+    [3.2, 3.2, 0, 0.7, 0.7, 0.7, "orange"],
+  ],
+  // Verhuizen: links de oude site als contour, rechts de nieuwe in blauw, ertussen redirects.
+  "website-migreren": [
+    [0, 3.4, 0, 1.4, 1.4, 1.4, "ghost"],
+    [0.45, 2.55, 0, 0.5, 0.5, 0.25, "orange"],
+    [0.45, 1.85, 0, 0.5, 0.5, 0.25, "orange"],
+    [0.45, 1.15, 0, 0.5, 0.5, 0.25, "orange"],
+    [0, -0.6, 0, 1.4, 1.4, 1.4, "blue"],
+  ],
+  // Webshop: een blauw blok als winkel, vooraan drie oranje producten en een platte kassa.
+  "webshop-laten-maken": [
+    [0, 0.6, 0, 1.8, 1.8, 1.8, "blue"],
+    [2.1, 2.0, 0, 0.45, 0.45, 0.45, "orange"],
+    [2.1, 1.35, 0, 0.45, 0.45, 0.45, "orange"],
+    [2.1, 0.7, 0, 0.45, 0.45, 0.45, "orange"],
+    [2.1, -0.4, 0, 0.9, 0.8, 0.25, "charcoal"],
+  ],
 };
 
 const C30 = Math.cos(Math.PI / 6), S30 = 0.5;

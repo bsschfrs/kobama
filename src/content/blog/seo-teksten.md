@@ -69,6 +69,8 @@ Alles over het laten maken van een website, van kosten tot onderhoud, lees je in
 
 Wat een landingspagina is en wat erop hoort, lees je in [wat is een landingspagina](/blog/wat-is-een-landingspagina/).
 
+Ook de beschrijving van je afbeeldingen telt mee. Hoe je die schrijft, lees je in [wat is een alt-tekst](/blog/alt-tekst/).
+
 ## Veelgestelde vragen
 
 ### Wat is het verschil tussen een SEO-tekst en een gewone tekst?

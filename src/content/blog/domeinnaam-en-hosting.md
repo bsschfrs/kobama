@@ -66,6 +66,8 @@ Wat een website in totaal kost, inclusief hosting en domeinnaam, lees je in [wat
 
 Hoe je met je domeinnaam een eigen e-mailadres krijgt, lees je in [zakelijk e-mailadres](/blog/zakelijk-e-mailadres/).
 
+Verandert bij een overstap ook het adres van je pagina's, lees dan [website verhuizen](/blog/website-migreren/).
+
 ## Veelgestelde vragen
 
 ### Waar host je een domeinnaam?

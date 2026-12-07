@@ -49,9 +49,14 @@ Zet de status op `concept` zodra je begint.
 - Leg vast: hoofdzoekwoord, 3 tot 8 vragen, en wat wij kunnen toevoegen dat de top 10
   niet heeft.
 
-### 3. Interview met de founders (verplicht)
-Stel vóór het schrijven gerichte vragen aan Bas, Koen of Mats. Schrijf niet verder
-zonder antwoorden. Vraag naar:
+### 3. Interview met de founders (alleen als het artikel iets nieuws over KOBAMA zegt)
+Kijk eerst in `FOUNDER-INPUT.md`. Kun je de sectie over KOBAMA volledig vullen met wat daar
+al bevestigd staat, en komt de rest uit gelezen bronnen, dan is geen interview nodig.
+(Afgesproken met Bas, 07-12-2026.)
+Moet het artikel iets over KOBAMA beweren dat daar niet staat (een aanpak, prijs, platform,
+voorbeeld of citaat), stel dan vóór het schrijven gerichte vragen aan Bas, Koen of Mats.
+Bundel de vragen voor een hele reeks op één vragenkaart. Schrijf dat deel niet zonder
+antwoorden. Vraag naar:
 - Hun eigen aanpak en keuzes bij dit onderwerp, en waarom.
 - Concrete voorbeelden uit eigen werk (alleen met toestemming te noemen).
 - Cijfers die ze kunnen bevestigen (doorlooptijden, prijsindicaties, aantallen).
@@ -212,7 +217,7 @@ placeholder: false
 - [ ] Beschrijving 120-155 tekens, uniek, zegt wat de lezer krijgt.
 - [ ] Eerste alinea beantwoordt de titelvraag volledig.
 - [ ] Elke H2 is een concrete vraag of bewering; elke sectie begint met een los antwoord.
-- [ ] Minstens één sectie met eigen ervaring van KOBAMA uit het interview.
+- [ ] Minstens één sectie met eigen ervaring van KOBAMA, uit `FOUNDER-INPUT.md` of het interview.
 - [ ] Elk cijfer en elke claim komt van een founder of een gelinkte, gelezen bron.
 - [ ] Geen verzonnen klanten, bedragen, resultaten of citaten. Geen placeholders meer.
 - [ ] Veelgestelde vragen zichtbaar, met antwoorden die op zichzelf kloppen.

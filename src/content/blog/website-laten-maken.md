@@ -29,6 +29,8 @@ Een eenvoudige site is vaak genoeg. Wanneer één pagina volstaat, lees je op de
 
 Of je site op maat, met WordPress of met een sjabloon gebouwd wordt, lees je in [maatwerk, WordPress of sjabloon](/blog/maatwerk-website/).
 
+Wil je online verkopen, lees dan eerst [webshop laten maken](/blog/webshop-laten-maken/).
+
 ## Wat kost een website laten maken?
 
 De bouw van een website betaal je één keer, hosting, een domeinnaam en onderhoud komen daar jaarlijks of maandelijks bij. Bij KOBAMA kan een website vanaf €800 excl. btw. Wat jouw site precies kost, hangt af van het type site en van wat je ons nog meer wilt laten doen, zoals SEO.

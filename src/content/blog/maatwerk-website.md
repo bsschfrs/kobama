@@ -54,6 +54,8 @@ Kijk bij de prijs niet alleen naar het eenmalige bedrag. Reken ook uit wat de si
 
 Een maatwerk website wordt duurder naarmate hij meer moet kunnen. Een webshop is bijvoorbeeld complexer dan een site met een paar pagina's, en kost daarom meer om te bouwen.
 
+Waar je begint als je online wilt verkopen, lees je in [webshop laten maken](/blog/webshop-laten-maken/).
+
 Waar de prijs van een website verder van afhangt, lees je in [wat kost een website laten maken](/blog/wat-kost-een-website-laten-maken/).
 
 ## Wanneer kies je voor welke website?

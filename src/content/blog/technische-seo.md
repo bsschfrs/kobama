@@ -56,6 +56,12 @@ Een paar dingen kun je zelf controleren, zonder technische kennis:
 
 Wil je meer zien, dan kun je je site aanmelden bij Google Search Console. Dat is een gratis tool van Google die laat zien welke pagina's Google heeft opgenomen en waar het problemen ziet.
 
+Hoe je je pagina's met elkaar verbindt, lees je in [interne links](/blog/interne-links/).
+
+Waarom elke afbeelding een beschrijving nodig heeft, lees je in [wat is een alt-tekst](/blog/alt-tekst/).
+
+Hoe je zorgt dat je pictogram naast je site in Google staat, lees je in [wat is een favicon](/blog/wat-is-een-favicon/).
+
 ## Hoe wij dit aanpakken
 
 Op kobama.nl hebben we de technische basis zelf op orde. De site draait op https, heeft een sitemap en duidelijke adressen, werkt op een telefoon en laadt snel. Onze bedrijfsgegevens staan als gestructureerde gegevens op de site.
@@ -77,6 +83,8 @@ Technische SEO is voor een eenvoudige website meestal niet moeilijk. De meeste p
 ### Heb ik een sitemap nodig?
 
 Een sitemap is voor een kleine website niet verplicht. Google schrijft in zijn [SEO-startgids](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) dat Google pagina's vooral vindt via links vanaf andere pagina's. Een sitemap helpt wel, en de meeste websitesystemen maken hem automatisch.
+
+Hoe een sitemap werkt en hoe je hem aanmeldt, lees je in [wat is een sitemap](/blog/wat-is-een-sitemap/).
 
 ### Wat zijn Core Web Vitals?
 

@@ -58,6 +58,8 @@ Werk dit bestand bij zodra een founder iets bevestigt of corrigeert. Noteer wie 
 - Wil een klant veel zelf publiceren (bijvoorbeeld elke week blogs of nieuws), dan raadt KOBAMA WordPress aan,
   ook als de klant dan niet bij KOBAMA uitkomt. (Bas, 07-12-2026)
 - KOBAMA kan ook **webshops** bouwen. Dat zijn complexere websites en die kosten meer. (Bas, 07-12-2026)
+  Het platform voor een webshop hangt af van de klant. Geen bedrag noemen voor webshops:
+  de prijs volgt na een gesprek. (Bas, 07-12-2026)
 
 ## Voorbeelden die we mogen noemen
 

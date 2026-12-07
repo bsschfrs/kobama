@@ -28,7 +28,7 @@ Elk cluster linkt naar de pijler, de pijler linkt naar elk cluster.
 | 2 | live (07-12-2026) | Maatwerk, WordPress of sjabloon: welke website past bij jou? (`maatwerk-website`) | maatwerk website laten maken (1.700, 3), wordpress website laten maken (1.700, 3), wordpress website laten bouwen (1.100, 1), website laten maken wordpress (800, 12), website op maat laten maken (500, 16), wordpress website laten maken prijs (400, 7) |
 | 3 | live (11-11-2026) | Google-bedrijfsprofiel: aanmaken en goed invullen | google mijn bedrijf (10.000, 4), google bedrijfsprofiel (3.500, 13), bedrijfsprofiel google (800, 4), google bedrijfsprofiel aanmaken (500, 5), google bedrijfsprofiel optimaliseren (250, n.b.), mijn bedrijf op google maps (150, 14) |
 | 4 | gepland (12-11-2026 09:00) | Website onderhoud: wat is het en wat heb je nodig? | website onderhoud (1.100, 3) |
-| 5 | open | Webshop laten maken: waar begin je? | webshop laten maken (2.200, 3), shopify website laten maken kosten (300, 2), wat kost een webshop laten maken (150, 0) |
+| 5 | gepland (13-12-2026 09:00) | Webshop laten maken: waar begin je? (`webshop-laten-maken`) | webshop laten maken (2.200, 3), shopify website laten maken kosten (300, 2), wat kost een webshop laten maken (150, 0) |
 | 6 | gepland (14-11-2026 09:00) | Een website laten maken als zzp'er | website laten maken zzp (600, 1) |
 | 7 | gepland (15-11-2026 09:00) | Goedkope website laten maken: waar je op let | betaalbare website laten maken (600, 18), goedkope website laten maken (500, 14), goedkoop website laten maken (350, 35) |
 | 8 | gepland (13-11-2026 09:00) | Domeinnaam en hosting: wat is het verschil? | wat is een domeinnaam (600, 0), wat is hosting (400, 6), wat kost een domeinnaam (200, 7) |
@@ -90,6 +90,26 @@ de site wel vertoningen krijgt, maar vooral op informatieve termen. Deze reeks z
 | gepland (30-11-2026 09:00) | Wat is een landingspagina en wanneer heb je er een nodig? | wat is een landingspagina (150, 0) |
 | gepland (01-12-2026 09:00) | Zakelijk e-mailadres: hoe krijg je er een? | zakelijk e-mailadres (100, 4), hoe krijg je een zakelijk e-mailadres (100) |
 | gepland (02-12-2026 09:00) | Wat is een cms en heb je er een nodig? | wat is cms (250), wat is een cms (200, 0) |
+
+## Vierde tak: techniek en basis uitgelegd (gepland 7 december 2026)
+
+Onderzoek: Ahrefs, land Nederland, 7 december 2026. Gekozen omdat de KD 0 tot 4 is en de
+artikelen zonder nieuw founder-interview kunnen: feiten uit Google- en W3C-documentatie,
+KOBAMA-feiten uit `FOUNDER-INPUT.md` en de eigen site.
+
+| Status | Artikel | Belangrijkste zoekwoorden (volume, KD) |
+|---|---|---|
+| gepland (08-12-2026 09:00) | Wat is een sitemap en heb je er een nodig? (`wat-is-een-sitemap`) | wat is een sitemap (300, 0), wat is een xml sitemap (200) |
+| gepland (09-12-2026 09:00) | Wat is een favicon en hoe zorg je dat Google hem toont? (`wat-is-een-favicon`) | wat is een favicon (200, 0) |
+| gepland (10-12-2026 09:00) | Wat is een alt-tekst en hoe schrijf je een goede? (`alt-tekst`) | alt tekst (300, 0), wat is een alt tekst (90, 0) |
+| gepland (11-12-2026 09:00) | Interne links: wat zijn het en hoe gebruik je ze goed? (`interne-links`) | interne links (300, 0) |
+| gepland (12-12-2026 09:00) | Website verhuizen: zo houd je je plek in Google (`website-migreren`) | website migreren (100, 0) |
+
+Bewust nog niet: Google Analytics (150, 4) en algemene voorwaarden (150, 10). Die vragen
+juridische bronnen (Autoriteit Persoonsgegevens, Ondernemersplein) die zich op 7 december
+niet automatisch lieten lezen. Eerst de bronnen zelf openen, dan schrijven.
+
+Wachtrij loopt tot en met **13 december 2026**. Plan de volgende reeks vóór die datum.
 
 ## Geen blog: landingspagina's
 
